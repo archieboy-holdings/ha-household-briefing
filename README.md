@@ -8,7 +8,7 @@ No cloud. No API keys. No LLM. No subscription. It reads your local state
 machine and writes sentences. Nothing leaves your network.
 
 ```text
-Good morning. It is Thursday, September 4.
+Good morning. It is Friday, September 4.
 
 Outside it is partly cloudy and 61°F. Today expect sunny skies, a high of
 74°F and a low of 55°F.
