@@ -4,10 +4,10 @@
   "codeowners": ["@archieboy"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/archieboy/ha-household-briefing",
+  "documentation": "https://github.com/archieboy-holdings/ha-household-briefing",
   "integration_type": "service",
   "iot_class": "calculated",
-  "issue_tracker": "https://github.com/archieboy/ha-household-briefing/issues",
+  "issue_tracker": "https://github.com/archieboy-holdings/ha-household-briefing/issues",
   "requirements": [],
   "single_config_entry": true,
   "version": "0.1.0"

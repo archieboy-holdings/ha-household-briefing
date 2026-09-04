@@ -58,7 +58,7 @@ same sentences. It works on a fresh install and it works on 2,000 entities.
 ## Install
 
 **HACS (recommended):** HACS → three-dot menu → *Custom repositories* → add
-`https://github.com/archieboy/ha-household-briefing` as an *Integration* →
+`https://github.com/archieboy-holdings/ha-household-briefing` as an *Integration* →
 install **Household Briefing** → restart Home Assistant.
 
 **Manual:** copy `custom_components/household_briefing/` into your `config/custom_components/`
