@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Household Briefing",
+        "description": "Adds the briefing service and sensor. There is nothing to configure — it reads the entities you already have. You can tune which sections appear later under Options."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Household Briefing is already set up. One instance covers the whole home."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Briefing options",
+        "data": {
+          "include_weather": "Include weather",
+          "include_calendar": "Include today's calendar",
+          "include_people": "Include who is home",
+          "include_house": "Include doors, locks, lights, and thermostats",
+          "include_attention": "Include low batteries, updates, and unresponsive devices",
+          "battery_threshold": "Report batteries at or below this percentage",
+          "create_notification": "Show a notification each time a briefing is generated"
+        }
+      }
+    }
+  }
+}

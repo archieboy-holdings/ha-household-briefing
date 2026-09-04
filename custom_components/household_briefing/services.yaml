@@ -1,0 +1,15 @@
+generate:
+  name: Generate briefing
+  description: >-
+    Compose a fresh plain-English household briefing from the current state of
+    your home. Updates sensor.household_briefing, fires the
+    household_briefing_generated event, and returns the text as response data.
+  fields:
+    notify:
+      name: Show notification
+      description: >-
+        Also show the briefing as a persistent notification. Leave empty to
+        follow the integration's configured default.
+      required: false
+      selector:
+        boolean:

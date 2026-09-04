@@ -1,0 +1,38 @@
+# A 7:00 AM briefing, delivered three ways. Use whichever blocks you like.
+# The service also returns the text as response data, so you can pipe it
+# anywhere an automation can reach.
+
+automation:
+  # 1) Generate every morning and show it as a persistent notification.
+  - alias: "Morning briefing — generate"
+    triggers:
+      - trigger: time
+        at: "07:00:00"
+    actions:
+      - action: household_briefing.generate
+        data:
+          notify: true
+
+  # 2) Send it to your phone when it is generated.
+  - alias: "Morning briefing — to my phone"
+    triggers:
+      - trigger: event
+        event_type: household_briefing_generated
+    actions:
+      - action: notify.mobile_app_your_phone   # change to your notify service
+        data:
+          title: "Household Briefing"
+          message: "{{ trigger.event.data.briefing }}"
+
+  # 3) Read it aloud on a speaker.
+  - alias: "Morning briefing — speak it"
+    triggers:
+      - trigger: event
+        event_type: household_briefing_generated
+    actions:
+      - action: tts.speak
+        target:
+          entity_id: tts.home_assistant_cloud   # or your TTS entity
+        data:
+          media_player_entity_id: media_player.kitchen_speaker
+          message: "{{ trigger.event.data.briefing }}"
